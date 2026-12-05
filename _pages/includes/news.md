@@ -1,4 +1,5 @@
 # 🔥 News
+- *2026.12* Released **GrooveAct**.
 - *2026.12* 2 papers accepted to **AAAI 2027** (1 first-author).
 - *2026.07* 3 papers accepted to **ACM MM 2026** (1 first-author).
 - *2026.04* 2 papers accepted to **ICML 2026**.
